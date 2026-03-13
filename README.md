@@ -1,5 +1,7 @@
 # Trux
 
+![](trux.png)
+
 A CLI that combines git worktrees with tmux sessions, inspired by [tmuxinator](https://github.com/tmuxinator/tmuxinator).
 
 Trux lets you define project templates that spin up a git worktree on a new branch and launch a fully configured tmux session in one command. Each worktree gets its own isolated copy of the repo, so you can work on multiple features simultaneously without stashing or switching branches.
