@@ -1,0 +1,21 @@
+# ~/.config/trux/<%= name %>.yml
+
+name: <%= name %>
+repo: ~/code/<project>
+worktree_dir: ~/worktrees/<project>
+branch_convention: "feature/<name>"
+
+# Runs in each pane before other commands
+# pre_window: source .env
+
+windows:
+  - editor:
+      layout: main-vertical
+      panes:
+        - vim .
+        - guard
+  - server: bundle exec rails s
+  - console: bundle exec rails c
+
+# Runs after session is created
+# on_start: echo "Ready to go!"
